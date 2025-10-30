@@ -2,6 +2,8 @@
 
 import React, { useState } from "react";
 import { FaPlus, FaMinus } from "react-icons/fa";
+import { useNavigate } from "react-router-dom"; 
+
 import {
   FaFacebookF,
   FaTwitter,
@@ -14,6 +16,8 @@ import {
 
 
 const Card_Detail = () => {
+    const navigate = useNavigate();
+  
   const [openIndex, setOpenIndex] = useState(null);
 
   const toggleFAQ = (index) => {
@@ -24,41 +28,57 @@ const Card_Detail = () => {
     {
       title: "Washing and Air Jet Cleaning Machine",
       subtitle: "Washing and Air Jet Cleaning Machines",
+          path: "/products",
+
       img: "https://www.brothersindia.com/images/products/wash-air/AIRWASH-240-INV.jpg",
     },
     {
       title: "Dry Syrup Powder Filling Machine",
       subtitle: "Dry Syrup Powder Filling Machines",
+                path: "/products",
+
       img: "https://www.brothersindia.com/images/products/dry-syrup/DRYFILL-20.jpg",
     },
     {
       title: "Liquid Filling Machine",
       subtitle: "Liquid Filling Machines",
+                path: "/products",
+
       img: "https://www.brothersindia.com/images/products/Liquid-Filling-Machine/LIQFILL-150FM.jpg",
     },
     {
       title: "Capping Machine",
       subtitle: "Capping Machines",
+                path: "/products",
+
       img: "https://www.brothersindia.com/images/products/bottle-caping-machine/CAPSEAL-80L.jpg",
     },
     {
       title: "Leaflet / Outserter Pasting Machine",
       subtitle: "Leaflet / Outserter Pasting Machines",
+                path: "/products",
+
       img: "https://www.brothersindia.com/images/products/leaflet-outserter-pasting-machine/LOPM_AHLI-150-Prod.jpg",
     },
     {
       title: "Shrink Sleeve Machine",
       subtitle: "Shrink Sleeve Machines",
+                path: "/products",
+
       img: "https://www.brothersindia.com/images/products/shrink-sleeve-machines/SleevPACK-150.jpg",
     },
     {
       title: "Rotary Labelling Machine",
       subtitle: "Rotary Labelling Machines",
+                path: "/products",
+
       img: "https://www.brothersindia.com/images/products/rotary-labelling-machine/LABELSTIK-600.jpg",
     },
     {
       title: "Sticker Labelling Machine",
       subtitle: "Sticker Labelling Machines",
+                path: "/products",
+
       img: "https://www.brothersindia.com/images/products/stiker-labeling-machine/LABELSTIK-150.jpg",
     },
     {
@@ -69,11 +89,15 @@ const Card_Detail = () => {
     {
       title: "Capsule Filling Machine",
       subtitle: "Capsule Filling Machine",
+                path: "/products",
+
       img: "https://www.brothersindia.com/images/products/capsule-filling-machine/automatic-table-top2.jpg",
     },
     {
       title: "Checkweigher Machine",
       subtitle: "Check Weigher",
+                path: "/products",
+
       img: "https://www.brothersindia.com/images/products/check-weigher.jpg",
     },
   ];
@@ -153,6 +177,8 @@ const Card_Detail = () => {
               {productList.map((product, index) => (
                 <div
                   key={index}
+                              onClick={() => product.path && navigate(product.path)}
+
                   className="border border-gray-200 rounded-2xl p-4 sm:p-5 bg-gray-50 hover:shadow-lg transition duration-300"
                 >
                   <img

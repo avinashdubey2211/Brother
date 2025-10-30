@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-// import { FaWhatsapp } from "react-icons/fa";
+import { FaWhatsapp } from "react-icons/fa";
 import Homes from "./Page/Homes/Index";
 import "./App.css";
 import {
@@ -57,14 +57,14 @@ function App() {
       </div>
 
       {/* WhatsApp  Button */}
-      {/* <a
+      <a
         href="https://wa.me/917317018945"
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-5 z-50 left-10 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition duration-300"
       >
         <FaWhatsapp size={30} />
-      </a> */}
+      </a>
     </div>
   );
 }
